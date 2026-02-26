@@ -1,0 +1,6 @@
+PyQt5
+numpy
+open3d
+plyfile
+numpy-stl
+scipy
